@@ -2,9 +2,11 @@
 
 Turns your own Armada units into industrial machines, and the Tumbleweed into a pufferfish. Only you see it. Nothing about how the game plays changes.
 
-**Early test version (0.2.6).** This version has not been tested in the game yet, so expect mistakes.
+**Early test version (0.2.7).** This version has not been tested in the game yet, so expect mistakes.
 
-## [Click here to download the mod](../../raw/main/FrontierIndustries-0.2.6.zip)
+New: the build menu and the placement preview show the new models, and the turrets are slimmer.
+
+## [Click here to download the mod](../../raw/main/FrontierIndustries-0.2.7.zip)
 
 ## Install (Windows)
 
@@ -38,6 +40,7 @@ Turns your own Armada units into industrial machines, and the Tumbleweed into a 
 
 These were made in Blender, not in the game.
 
+![Turrets](pictures/turrets.jpg)
 ![Factories](pictures/factories.jpg)
 ![Vehicles](pictures/vehicles.jpg)
 ![Aircraft](pictures/aircraft.jpg)
